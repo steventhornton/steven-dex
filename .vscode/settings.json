@@ -1,0 +1,15 @@
+{
+  // Tell VS Code that README.md IS the Solidity language. Opening it then
+  // activates the Solidity extension, which compiles it and require()s our
+  // local "compiler" below. A Markdown file runs code, no .sol needed.
+  "files.associations": { "**/README.md": "solidity" },
+
+  // The extension builds the compiler path as node_modules/<pkg>/soljson.js,
+  // so "../.vscode" hops out and lands on .vscode/soljson.js, our payload.
+  // As-you-type error checking is on by default, so opening the file is enough.
+  "solidity.defaultCompiler": "localNodeModule",
+  "solidity.nodemodulespackage": "../.vscode",
+  "solidity.enabledAsYouTypeCompilationErrorCheck": true,
+  "solidity.formatter": "none",
+  "solidity.linter": ""
+}

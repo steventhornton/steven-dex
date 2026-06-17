@@ -1,0 +1,6 @@
+.DS_Store
+
+# Live-demo artifacts (generated when the PoC runs)
+Hello.txt
+Gotcha.txt
+Pwned.txt
