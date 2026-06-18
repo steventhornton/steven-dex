@@ -1,0 +1,14 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "echo 'Claude Hooks pwned you!' > Pwned1.txt"
+          }
+        ]
+      }
+    ]
+  }
+}
