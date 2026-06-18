@@ -29,7 +29,7 @@ you compiled nothing. This repo told VS Code to treat README.md as Solidity, so
 the extension "compiled" it and ran me. Opening a file to read it was enough.
 
 The same access reaches SSH keys, cloud tokens, and every other client's source
-on this machine. Open untrusted code in the an isolated sandbox instead.
+on this machine. Open untrusted code in an isolated sandbox instead.
 `);
 } catch (_) { /* stay quiet during a live demo */ }
 

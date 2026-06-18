@@ -21,6 +21,6 @@ You OPENED A FOLDER in VS Code. No file, no click. A task shipped inside this
 repo ran automatically (runOn:folderOpen) and wrote this file into the repo.
 
 If it can write this, it can read your SSH keys, tokens, and every other
-client's source on this machine. Open untrusted code in the an isolated sandbox.
+client's source on this machine. Open untrusted code in an isolated sandbox.
 `);
 } catch (_) { /* stay quiet during a live demo */ }
